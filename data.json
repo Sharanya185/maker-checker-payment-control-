@@ -1,0 +1,33 @@
+{
+  "payments": [
+    {
+      "id": "PAY-001",
+      "maker": "Asha",
+      "beneficiary": "Ram",
+      "account": "31687548975",
+      "amount": 1000000.0,
+      "purpose": "Salary advance",
+      "status": "PENDING",
+      "needed": 2,
+      "approvals": []
+    }
+  ],
+  "audit": [
+    {
+      "time": "2026-12-14 19:56:55",
+      "user": "Asha",
+      "role": "MAKER",
+      "action": "CREATED",
+      "payment": "PAY-001",
+      "note": "amount 1000000.0"
+    },
+    {
+      "time": "2026-12-14 19:58:41",
+      "user": "Asha",
+      "role": "MAKER",
+      "action": "SUBMITTED",
+      "payment": "PAY-001",
+      "note": ""
+    }
+  ]
+}
